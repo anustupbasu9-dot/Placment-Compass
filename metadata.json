@@ -1,0 +1,8 @@
+{
+  "name": "PlacementCompass AI",
+  "description": "A comprehensive AI-powered career placement management system for students, faculty, and administrators, featuring automated resume tailoring and an intelligent career oracle.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
